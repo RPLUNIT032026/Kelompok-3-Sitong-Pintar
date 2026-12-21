@@ -2,16 +2,16 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+guys+di+Profile+kami!;Selamat+datang+di+SI+TONG+PINTAR;Digital+Twin+Monitoring+Tong+Sampah" alt="Welcome guys di Profile kami!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=9B86BD&center=true&vCenter=true&width=600&lines=Welcome+guys+di+Profile+kami!;Selamat+datang+di+SI+TONG+PINTAR;Digital+Twin+Monitoring+Tong+Sampah" alt="Welcome guys di Profile kami!" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5F8A8B,100:A8D5BA&height=200&section=header&text=Selamat%20Datang!%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" alt="Selamat Datang" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CDB4DB,50:FFC8DD,100:BDE0FE&height=200&section=header&text=Selamat%20Datang!%20%F0%9F%91%8B&fontSize=42&fontColor=4A3F6B&animation=fadeIn" width="100%" alt="Selamat Datang" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Kami+Sarah%2C+Riska%2C+dan+Nabila;Pantau+kepenuhan%2C+kelola+sampah+lebih+efisien" alt="Kami Sarah, Riska, dan Nabila" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=9B86BD&center=true&vCenter=true&width=600&lines=Kami+Sarah%2C+Riska%2C+dan+Nabila;Pantau+kepenuhan%2C+kelola+sampah+lebih+efisien" alt="Kami Sarah, Riska, dan Nabila" />
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-FFC8DD?style=for-the-badge&logo=html5&logoColor=4A3F6B)
+![CSS](https://img.shields.io/badge/CSS-BDE0FE?style=for-the-badge&logo=css3&logoColor=4A3F6B)
+![JavaScript](https://img.shields.io/badge/JavaScript-FDF0B5?style=for-the-badge&logo=javascript&logoColor=4A3F6B)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-CDB4DB?style=for-the-badge&logo=githubpages&logoColor=4A3F6B)
 
 </div>
 
@@ -46,6 +46,7 @@
 ## 🚦 Alur Status Tong
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#E9DDF5','primaryTextColor':'#4A3F6B','primaryBorderColor':'#CDB4DB','lineColor':'#9B86BD'}}}%%
 stateDiagram-v2
     direction LR
     Normal --> HampirPenuh
@@ -77,6 +78,6 @@ stateDiagram-v2
 **Universitas Samudra** · Program Studi Informatika
 Rekayasa Perangkat Lunak · 2026
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A8D5BA,100:5F8A8B&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BDE0FE,50:FFC8DD,100:CDB4DB&height=110&section=footer" width="100%" alt="" />
 
 </div>
