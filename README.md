@@ -17,8 +17,7 @@
 
 ## 🚀 Kelompok 3 — SI TONG PINTAR
 
-> 💙 **BISMILLAH NILAI BAGUS** 💙
-> *Mohon maaf ya Ibu kalau masih banyak kekurangan. Semoga proyek kami bermanfaat dan mendapatkan hasil yang baik.*
+> *Ibu, terima kasih sudah sabar membimbing kami. Proyek ini lahir dari proses belajar, mencoba, gagal, lalu mencoba lagi. Kami sadar hasilnya belum sempurna, mohon maaf atas segala kekurangannya. Semoga setiap ilmu yang Ibu berikan menjadi amal yang terus mengalir, dan karya kecil kami ini bisa membawa manfaat. 🤍*
 
 ## ✨ Tentang Proyek
 
